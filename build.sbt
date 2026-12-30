@@ -9,7 +9,7 @@ ThisBuild / semanticdbVersion                              := scalafixSemanticdb
 
 val format = taskKey[Unit]("Format files using scalafmt and scalafix")
 
-val catsEffect = "3.7.1"
+val catsEffect = "3.7.2"
 val cats       = "2.13.0"
 val logback    = "1.6.10"
 val scalaMock  = "7.6.3"
